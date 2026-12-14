@@ -1,0 +1,13 @@
+name: ej2
+on: push
+linter: pylint
+jobs:
+  ej2:
+    runs-on: ubuntu-latest
+
+    permissions:
+      security-events: write
+      
+    steps:
+      - name: Analizar calidad
+        run: advanced-security/python-lint-code-scanning-action@v1
