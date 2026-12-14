@@ -1,3 +1,8 @@
-def suma():
-  z=1+3
-  print(z)
+def sumar(a, b):
+    return a + b
+
+
+num1 = 5
+num2 = 3
+
+print(sumar(num1, num2))
